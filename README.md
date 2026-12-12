@@ -49,7 +49,7 @@ Vue                      1 repo              █░░░░░░░░░░�
 <!--START_SECTION:github_data-->
 **🐱 My GitHub Data** 
 
-> 📦 190.5 kB Used in GitHub's Storage 
+> 📦 190.0 kB Used in GitHub's Storage 
  > 
 > 🏆 1,418 Contributions in the Year 2026
  > 
